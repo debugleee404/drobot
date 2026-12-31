@@ -26,9 +26,7 @@
 
 ### #1: Release
 
-* Input -> DI: 10 & RG2-0 Width >= 40mm, Output-> RG2-0 Width 80mm, 15 N, DO:10
-
-
+* Input -> DI: 01 & RG2-0 Width <= 40mm, Output-> RG2-0 Width 100mm, 15 N, DO:01
 
 
 
